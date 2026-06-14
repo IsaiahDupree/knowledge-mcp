@@ -18,9 +18,9 @@ private trading repo too — no GitHub auth needed.
 ## Run / register
 ```bash
 pip install mcp
-# register at user scope (available in every project):
+# register at user scope (available in every project); run from the repo dir:
 claude mcp add knowledge --scope user -- $(python3 -c 'import sys;print(sys.executable)') \
-  /Users/isaiahdupree/Documents/Software/knowledge-mcp/server.py
+  "$(pwd)/server.py"
 ```
 
 ## Add another knowledge base
